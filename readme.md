@@ -5,6 +5,8 @@ administrar clientes, destinos, paquetes y reservas, además de gestionar
 usuarios y revisar el historial de acceso. Los datos se guardan en MySQL y el
 acceso al sistema se realiza mediante correo y contraseña.
 
+esta aplicación fue creada por los estudiantes Miguel Burgos y Camila Ardiles para la materia Programación Orientada a Objetos con la Profesora Mariavictoria.
+
 ## Requisitos
 
 - Python 3
